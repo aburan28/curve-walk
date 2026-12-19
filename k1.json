@@ -1,0 +1,37 @@
+{
+  "S": "0x6f2abe8b6e28a8f56e0150eb0589775a3e79538dc9b7b53937339e7cf885d1561f8871aab60831ba220c7ea2a40716e8a5fd1714d11df9b5578466c6d5dd975caf7cfd13fa9e74ba8f5ce79461a6c80ab585bcf4b9cb248f7cd41e4fcffdcebe4534550730785fef3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63",
+  "curves": {
+    "secp160k1": {
+      "p": "0xfffffffffffffffffffffffffffffffeffffac73",
+      "a": 0,
+      "b": 7,
+      "gx": "0x3b4c382ce37aa192a4019e763036f4f5dd4d7ebb",
+      "gy": "0x938cf935318fdced6bc28286531733c3f03c4fee",
+      "n": "0x0100000000000000000001b8fa16dfab9aca16b6b3"
+    },
+    "secp192k1": {
+      "p": "0xfffffffffffffffffffffffffffffffffffffffeffffee37",
+      "a": 0,
+      "b": 3,
+      "gx": "0xdb4ff10ec057e9ae26b07d0280b7f4341da5d1b1eae06c7d",
+      "gy": "0x9b2f2f6d9c5628a7844163d015be86344082aa88d95e2f9d",
+      "n": "0xfffffffffffffffffffffffe26f2fc170f69466a74defd8d"
+    },
+    "secp224k1": {
+      "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffeffffe56d",
+      "a": 0,
+      "b": 5,
+      "gx": "0xa1455b334df099df30fc28a169a467e9e47075a90f7e650eb6b7a45c",
+      "gy": "0x7e089fed7fba344282cafbd6f7e319f7c0b0bd59e2ca4bdb556d61a5",
+      "n": "0x010000000000000000000000000001dce8d2ec6184caf0a971769fb1f7"
+    },
+    "secp256k1": {
+      "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f",
+      "a": 0,
+      "b": 7,
+      "gx": "0x79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+      "gy": "0x483ada7726a3c4655da4fbfc0e1108a8fd17b448a68554199c47d08ffb10d4b8",
+      "n": "0xfffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141"
+    }
+  }
+}

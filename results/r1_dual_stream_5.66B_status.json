@@ -1,0 +1,16 @@
+{
+  "elapsed_sec": 81477.61,
+  "N_scanned_per_curve_per_stream": 5667977216,
+  "streams": ["G/N", "G/(N*b)"],
+  "total_point_divisions_8_streams": 45343817728,
+  "frontier_N": 5667977217,
+  "point_divisions_per_sec_total": 556519,
+  "indexed_cross_curve_invariants": 8388608,
+  "exact_structural_matches": 0,
+  "curves": {
+    "secp160r1": {"best_divb_target_bits": 114, "best_divb_target": "(B_k1/b_mod_p).B", "best_divb_stream": "G/(N*b)", "best_divb_N": 1939071487, "best_divb_nibbles": 17, "best_xdivb_vs_Bk1_bits": 114, "best_xdivb_stream": "G/N", "best_xdivb_N": 1895387703, "min_D": "none", "min_D_stream": "G/N", "min_D_N": 0, "leading_D_zero_bits": 0},
+    "secp192r1": {"best_divb_target_bits": 109, "best_divb_target": "((S_old//b)%p).low", "best_divb_stream": "G/(N*b)", "best_divb_N": 196341111, "best_divb_nibbles": 14, "best_xdivb_vs_Bk1_bits": 110, "best_xdivb_stream": "G/N", "best_xdivb_N": 4891629590, "min_D": "0x43", "min_D_stream": "G/(N*b)", "min_D_N": 5260021256, "leading_D_zero_bits": 17},
+    "secp224r1": {"best_divb_target_bits": 110, "best_divb_target": "(S_new/b_mod_p).B", "best_divb_stream": "G/(N*b)", "best_divb_N": 819110909, "best_divb_nibbles": 14, "best_xdivb_vs_Bk1_bits": 111, "best_xdivb_stream": "G/N", "best_xdivb_N": 5532180670, "min_D": "0x49b63ec0e5", "min_D_stream": "G/N", "min_D_N": 4703465369, "leading_D_zero_bits": 17},
+    "secp256r1": {"best_divb_target_bits": 109, "best_divb_target": "((S_new//b)%p).low", "best_divb_stream": "G/N", "best_divb_N": 2702142122, "best_divb_nibbles": 14, "best_xdivb_vs_Bk1_bits": 111, "best_xdivb_stream": "G/N", "best_xdivb_N": 3054858983, "min_D": "0x5a069924331dd265b3", "min_D_stream": "G/(N*b)", "min_D_N": 3347519380, "leading_D_zero_bits": 17}
+  }
+}

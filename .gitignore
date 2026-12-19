@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+cpp/r1_div_scan
+r1_status.json
+r1_events.jsonl
