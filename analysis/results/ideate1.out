@@ -10,7 +10,7 @@
 
 === 2. Full-state LCG with ANY (a,c): recover from 3 words, verify on the rest ===
   no full-state LCG fits across all word sizes / alignments / orders
-  (covers a=1 arithmetic progressions and c=0 multiplicative generators as special cases)
+  (even differences handled by 2-adic lifting, so c=0 multiplicative generators such as RANDU and 69069 are covered)
 
 === 3. DES / 3DES / RC4 under canonical or tiny keys ===
-  16843061 cipher keystreams tested (DES x13 keys x3 modes, 3DES, RC4 all 1-3 byte keys): no hits unless printed above
+  16843073 cipher keystreams tested (DES x13 keys x3 modes, 3DES, RC4 all 1-3 byte keys): no hits unless printed above

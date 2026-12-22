@@ -44,16 +44,21 @@ for nm, v, n in (("T166", T166, 168), ("x(H192)", xH192, 192), ("x(H160)", xH160
             for al, ws in wordsOf(v, n, wsize, order):
                 for direction, seq in (("fwd", ws), ("rev", ws[::-1])):
                     d0 = (seq[1] - seq[0]) % M; d1 = (seq[2] - seq[1]) % M
-                    if d0 % 2 == 0: continue        # not invertible mod 2^k
-                    a = (d1 * pow(d0, -1, M)) % M
-                    c = (seq[1] - a*seq[0]) % M
-                    ok = all((a*seq[i] + c) % M == seq[i+1] for i in range(len(seq)-1))
-                    if ok:
-                        hits += 1
-                        print(f"  HIT {nm} w={wsize} {order} align={al} {direction}: a=0x{a:x} c=0x{c:x}")
+                    if d0 == 0: continue            # constant sequence: not an LCG of interest
+                    val = (d0 & -d0).bit_length() - 1 # 2-adic valuation of d0
+                    if d1 % (1 << val): continue      # a*d0 = d1 needs 2^val | d1
+                    if val > 24: continue             # 2^val lifts to check; degenerate beyond this
+                    u = d0 >> val; Mv = M >> val
+                    aBase = ((d1 >> val) * pow(u, -1, Mv)) % Mv
+                    for lift in range(1 << val):      # every a == aBase (mod 2^(k-val))
+                        a = aBase + lift * Mv
+                        c = (seq[1] - a*seq[0]) % M
+                        if all((a*seq[i] + c) % M == seq[i+1] for i in range(len(seq)-1)):
+                            hits += 1
+                            print(f"  HIT {nm} w={wsize} {order} align={al} {direction}: a=0x{a:x} c=0x{c:x}")
 print(f"  {'no' if not hits else hits} full-state LCG fits across all word sizes / alignments / orders")
 # also: constant-difference (a=1) and pure multiplicative handled above; add x_{i+1} = a*x_i (c=0) check
-print("  (covers a=1 arithmetic progressions and c=0 multiplicative generators as special cases)")
+print("  (even differences handled by 2-adic lifting, so c=0 multiplicative generators such as RANDU and 69069 are covered)")
 
 # ---------- 3. Ciphers in counter/OFB mode under canonical keys ----------
 print("\n=== 3. DES / 3DES / RC4 under canonical or tiny keys ===")
@@ -65,9 +70,7 @@ except ImportError:
     print("  pycryptodome not available; installing...")
 import subprocess, sys
 if not have:
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "pycryptodome"],
-                   capture_output=True)
-    from Crypto.Cipher import DES, DES3, ARC4
+    raise SystemExit("pip install pycryptodome")
 targets = {"T166": T166.to_bytes(21,'big'), "B": B.to_bytes(19,'big'),
            "x(H192)": xH192.to_bytes(24,'big'), "x(H160)": xH160.to_bytes(20,'big')}
 core = bytes.fromhex("ce563f89a0ed9414f5aa28ad0d96d6795f9c")
@@ -92,7 +95,7 @@ for k in desKeys:
         except ValueError: pass
     for mode in ("ecb-ctr", "ofb0"):
         try:
-            k3 = k + k[::-1] + k
+            k3 = k + bytes(b ^ 0x5A for b in k) + bytes(b ^ 0xA5 for b in k)
             if mode == "ecb-ctr":
                 s = b"".join(DES3.new(k3, DES3.MODE_ECB).encrypt(i.to_bytes(8,'big')) for i in range(8))
             else:

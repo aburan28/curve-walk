@@ -39,7 +39,7 @@ for name, buf in (("T166", T166), ("x(H192)", xH192), ("x(H160)", xH160), ("core
                 found.append(("java.util.Random", name, align, order, seed, s0))
             # ---- lrand48: output = state >> 17 (31 bits); a 32-bit word of stream = two outputs' worth? no —
             #      lrand48 words are 31-bit values written as 4 bytes; top bit of each word must be 0 ----
-            if order == "BE" and all(w < (1 << 31) for w in ws[:3]):
+            if all(w < (1 << 31) for w in ws[:3]):
                 for low in range(1 << 17):
                     s1 = (t0 << 17) | low
                     s2 = (A*s1 + C) & MASK

@@ -1,0 +1,9 @@
+=== Test: are the r1/r2 SHA-1 seeds derived from k1 coordinates? ===
+  16 coordinates x 7 seeds, 3 hashes, 5 encodings, all windows
+  hits: NONE
+
+=== Test: is G or H a small multiple of the canonical smallest-x point? ===
+  secp160k1: P0 = smallest-x point (x=3);  G = [t]P0 for t<2^32: no;  H = [t]P0: no   (11s)
+  secp192k1: P0 = smallest-x point (x=1);  G = [t]P0 for t<2^32: no;  H = [t]P0: no   (17s)
+  secp224k1: P0 = smallest-x point (x=2);  G = [t]P0 for t<2^32: no;  H = [t]P0: no   (21s)
+  secp256k1: P0 = smallest-x point (x=1);  G = [t]P0 for t<2^32: no;  H = [t]P0: no   (32s)

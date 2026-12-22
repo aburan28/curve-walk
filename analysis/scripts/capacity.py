@@ -14,7 +14,7 @@ print("  b within a curve: all b in the prime-order sextic class give isomorphic
 print("  -> 0 bits.  Total freedom in (p, b) across all four curves: ~2.3 bits, all at 160.")
 print()
 print("  A hidden vulnerability V exploitable through this freedom would have to hold for")
-print("  >= 1 in 5 of random j=0 curves. secp256k1 is the most scrutinised curve in existence.")
+print("  >= 1 in 5 of random j=0 curves. secp256k1 is the ")
 print("  => The field/curve choice cannot carry a kleptographic payload. Only G can.")
 print()
 print("=== Freedom in the base point ===")

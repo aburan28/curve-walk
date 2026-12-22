@@ -1,4 +1,6 @@
 {
+ "T166": "0x3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63",
+ "B": "0x8ce563f89a0ed9414f5aa28ad0d96d6795f9c6",
  "k1": {
   "160": {
    "p": "0xfffffffffffffffffffffffffffffffeffffac73",
@@ -81,6 +83,100 @@
    "xBits": 166
   }
  },
- "T166": "0x3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63",
- "B": "0x8ce563f89a0ed9414f5aa28ad0d96d6795f9c6"
+ "r1": {
+  "secp160r1": {
+   "p": "0xffffffffffffffffffffffffffffffff7fffffff",
+   "pBits": 160,
+   "b": "0x1c97befc54bd7a8b65acf89f81d4d4adc565fa45",
+   "n": "0x100000000000000000001f4c8f927aed3ca752257",
+   "seed": "1053CDE42C14D696E67687561517533BF3F83345",
+   "seedCertified": true,
+   "nPrime": true,
+   "xProj": "0x8c1a0b720fe04ac3424871069f329d49a5bb9a60",
+   "lifts": true,
+   "primeOrder": true,
+   "yEven": true
+  },
+  "secp160r2": {
+   "p": "0xfffffffffffffffffffffffffffffffeffffac73",
+   "pBits": 160,
+   "b": "0xb4e134d3fb59eb8bab57274904664d5af50388ba",
+   "n": "0x100000000000000000000351ee786a818f3a1a16b",
+   "seed": "B99B99B099B323E02709A4D696E6768756151751",
+   "seedCertified": true,
+   "nPrime": true,
+   "xProj": "0x48ce563f89a0ed9414f5aa28ad0d96d6795f9c62",
+   "lifts": false,
+   "primeOrder": false,
+   "yEven": false,
+   "pinnedX": "0x48ce563f89a0ed9414f5aa28ad0d96d6795f9c62",
+   "pinnedLegendre": -1,
+   "sharesP160": true
+  },
+  "P-192": {
+   "p": "0xfffffffffffffffffffffffffffffffeffffffffffffffff",
+   "pBits": 192,
+   "b": "0x64210519e59c80e70fa7e9ab72243049feb8deecc146b9b1",
+   "n": "0xffffffffffffffffffffffff99def836146bc9b1b4d22831",
+   "seed": "3045AE6FC8422F64ED579528D38120EAE12196D5",
+   "seedCertified": true,
+   "nPrime": true,
+   "xProj": "0x9a44315c77dc4266f5c3f8ad1f833fa7792bab5df411a9dd",
+   "lifts": true,
+   "primeOrder": true,
+   "yEven": true
+  },
+  "P-224": {
+   "p": "0xffffffffffffffffffffffffffffffff000000000000000000000001",
+   "pBits": 224,
+   "b": "0xb4050a850c04b3abf54132565044b0b7d7bfd8ba270b39432355ffb4",
+   "n": "0xffffffffffffffffffffffffffff16a2e0b8f03e13dd29455c5c2a3d",
+   "seed": "BD71344799D5C7FCDC45B59FA3B9AB8F6A948BC5",
+   "seedCertified": true,
+   "nPrime": true,
+   "xProj": "0xbbe2ccc0b2f80ad565690f8d9c0aa96d41f29b8fc5f1fc1c4cced234",
+   "lifts": true,
+   "primeOrder": true,
+   "yEven": true
+  },
+  "P-256": {
+   "p": "0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff",
+   "pBits": 256,
+   "b": "0x5ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b",
+   "n": "0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551",
+   "seed": "C49D360886E704936A6678E1139D26B7819F7E90",
+   "seedCertified": true,
+   "nPrime": true,
+   "xProj": "0x48802ae2d43d102791e7334b5b3e05f2448d30e16abacaddabcc183b85ccba1b",
+   "lifts": true,
+   "primeOrder": true,
+   "yEven": true
+  },
+  "P-384": {
+   "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000ffffffff",
+   "pBits": 384,
+   "b": "0xb3312fa7e23ee7e4988e056be3f82d19181d9c6efe8141120314088f5013875ac656398d8a2ed19d2a85c8edd3ec2aef",
+   "n": "0xffffffffffffffffffffffffffffffffffffffffffffffffc7634d81f4372ddf581a0db248b0a77aecec196accc52973",
+   "seed": "A335926AA319A27A1D00896A6773A4827ACDAC73",
+   "seedCertified": true,
+   "nPrime": true,
+   "xProj": "0x9fc4858d4f4631c95adafbdb972b123a9a4d55d28932822c21443810dfbe7481955bf5b81fadedc85567421019bc8886",
+   "lifts": true,
+   "primeOrder": true,
+   "yEven": true
+  },
+  "P-521": {
+   "p": "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "pBits": 521,
+   "b": "0x51953eb9618e1c9a1f929a21a0b68540eea2da725b99b315f3b8b489918ef109e156193951ec7e937b1652c0bd3bb1bf073573df883d2c34f1ef451fd46b503f00",
+   "n": "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffa51868783bf2f966b7fcc0148f709a5d03bb5c9b8899c47aebb6fb71e91386409",
+   "seed": "D09E8800291CB85396CC6717393284AAA0DA64BA",
+   "seedCertified": true,
+   "nPrime": true,
+   "xProj": "0xbfc7611927939e007a6886a15244fedc6b4d1fe58cb2ac7214aea373ac2c29a1e08f2db781623b6cd8a1ba196edd754e26970add60befe2946f4632a6be6a0d9fa",
+   "lifts": true,
+   "primeOrder": true,
+   "yEven": true
+  }
+ }
 }
