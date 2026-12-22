@@ -1,0 +1,3 @@
+48-bit LCG inversion over ALL seeds (not just 32-bit), 4 alignments x 2 orders x 4 targets:
+  no 48-bit LCG state emits the shared core under any alignment or byte order.
+  (java.util.Random: full 2^48 seed space; lrand48: full 2^48 state space)

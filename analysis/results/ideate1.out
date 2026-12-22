@@ -1,0 +1,16 @@
+=== 1. Linear complexity (LFSR test). Random expectation ~ n/2 ===
+  T166     n=166  L =  84  (n/2 = 83)   random-like
+           reversed  L =  84
+  B        n=152  L =  76  (n/2 = 76)   random-like
+           reversed  L =  77
+  x(H192)  n=187  L =  94  (n/2 = 94)   random-like
+           reversed  L =  94
+  x(H160)  n=160  L =  81  (n/2 = 80)   random-like
+           reversed  L =  80
+
+=== 2. Full-state LCG with ANY (a,c): recover from 3 words, verify on the rest ===
+  no full-state LCG fits across all word sizes / alignments / orders
+  (even differences handled by 2-adic lifting, so c=0 multiplicative generators such as RANDU and 69069 are covered)
+
+=== 3. DES / 3DES / RC4 under canonical or tiny keys ===
+  16843073 cipher keystreams tested (DES x13 keys x3 modes, 3DES, RC4 all 1-3 byte keys): no hits unless printed above
